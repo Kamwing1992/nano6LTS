@@ -11,3 +11,6 @@ locale-gen
 
 # 默认区域语言保持英文 UTF-8，同时完整支持 zh_CN 字符解析
 update-locale LANG=en_US.UTF-8 LANGUAGE=en_US:en
+
+apt-get clean
+rm -rf /var/lib/apt/lists/*
