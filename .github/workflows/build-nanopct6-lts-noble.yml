@@ -37,6 +37,9 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
+      - name: Fix QEMU apt ENOMEM
+        run: sudo sysctl -w vm.overcommit_memory=1
+
       - name: Build Armbian Noble image for NanoPC T6 LTS
         uses: armbian/build@main
         with:
